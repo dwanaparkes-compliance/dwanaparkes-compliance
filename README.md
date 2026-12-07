@@ -1,6 +1,6 @@
 # Hi, I'm Dwana 👋
 
-Operations and program manager with 20 years in health tech and academic medicine, most recently in Legal, Privacy & Compliance.
+Operations and program manager with experience in health tech and academic medicine, most recently in Legal, Privacy & Compliance.
 
 **What I build**
 - Intake and triage workflows: SLA design, routing, dashboards (Jira, Linear, Slack forms)
